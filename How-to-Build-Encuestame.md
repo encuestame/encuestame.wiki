@@ -18,7 +18,7 @@ If you want deploy on web container you can find WAR file on (after run mvn inst
 
 ### Build with Node.js
 
-Switch the branch
+Since version 2.0, we use Node.js currently under development, please switch to the right branch
 
 ````bash
 git checkout 2.0-beta
