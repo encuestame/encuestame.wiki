@@ -14,3 +14,4 @@ we have wanted to move on and use a different stack for Encuestame 2.0, next ver
 * MongoDB
 * Dojo2 || React
 
+You can follow the changes the [2.0 branch](https://github.com/encuestame/encuestame/tree/2.0-beta) under development
