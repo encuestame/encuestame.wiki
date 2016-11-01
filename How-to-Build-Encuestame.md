@@ -22,7 +22,7 @@ Switch the branch
 
 ````bash
 git checkout 2.0-beta
-````bash
+````
 
 Build the project
 
@@ -30,4 +30,4 @@ Build the project
 npm run install
 npm run build
 npm run start
-````bash
+````
